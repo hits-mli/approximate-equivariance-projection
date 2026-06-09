@@ -10,8 +10,9 @@ We decompose a model into its equivariant and non-equivariant components and aug
 
 $$
 \begin{align*}
-\widehat T \in \arg\min_{\substack{T \in  \mathcal H}} L( T, \mathcal D) &+ {\lambda_G \|\textrm{equivariant part of} \, \, T \|^2} \\
-&+ {\lambda_\perp \|\textrm{non-equivariant part of} \, \, T \|^2}
+\widehat T \in \arg\min_{\substack{T \in  \mathcal H}} L( T, \mathcal D) 
+&+ \hspace{0.15em} {\lambda_G \Vert \hspace{0.15em} \textrm{equivariant part of} \enspace T \hspace{0.15em} \Vert^2} \\
+&+ \hspace{0.15em} {\lambda_\perp \Vert \hspace{0.15em} \textrm{non-equivariant part of} \enspace T \hspace{0.15em} \Vert^2}
 \end{align*}
 $$
 
@@ -48,17 +49,17 @@ The central question is how to measure the degree to which a model is equivarian
 
 $$
 \begin{align*}
-P(T)(v) = \int_G R^{-1}(g) T( g \cdot v) \operatorname{d} \mu(g)
+P(T)(v) = \int_G R^{-1}(g) T( g \cdot v) \enspace \textrm{d} \mu(g)
 \end{align*}
 $$
 
-which averages a function over the group orbit. A function $T$ is equivariant if and only if $T = P(T)$. Equivalently, $\|T - P(T)\|^2 = 0$. Thus, $\|T - P(T)\|^2 = 0$ provides a natural measure of non-equivariance.
+which averages a function over the group orbit. A function $T$ is equivariant if and only if $T = P(T)$. Equivalently, $\Vert T - P(T) \Vert^2 = 0$. Thus, $\Vert T - P(T) \Vert^2 = 0$ provides a natural measure of non-equivariance.
 
 We augment the task loss with penalties on the projected and residual components:
 
 $$
 \begin{align*}
-\widehat T \in \arg\min_{\substack{T \in  \mathcal H}} L( T, \mathcal D) + {\lambda_G \|P(T)\|^2 + \lambda_\perp \|T - P(T)\|^2}.
+\widehat T \in \arg\min_{\substack{T \in  \mathcal H}} L( T, \mathcal D) + {\lambda_G \hspace{0.15em} \Vert P(T) \Vert^2 + \lambda_\perp \hspace{0.15em} \Vert T - P(T) \Vert^2}.
 \end{align*}
 $$
 
